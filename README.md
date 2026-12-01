@@ -23,6 +23,12 @@
 </p>
 
 <p align="center">
+  🌐 <a href="https://hishamalwy.dev">hishamalwy.dev</a>
+  &nbsp;|&nbsp;
+  🚀 <a href="https://github.com/hishamalwy/Tafseel">Tafseel</a>
+</p>
+
+<p align="center">
   <img
     src="https://komarev.com/ghpvc/?username=hishamalwy&label=Profile%20Views&color=4010B0&style=flat"
     alt="Profile Views"

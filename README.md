@@ -23,9 +23,9 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://hishamalwy.dev">hishamalwy.dev</a>
+  <a href="https://hishamalwy.dev">hishamalwy.dev</a>
   &nbsp;|&nbsp;
-  🚀 <a href="https://github.com/hishamalwy/Tafseel">Tafseel</a>
+  <a href="https://github.com/hishamalwy/Tafseel">Tafseel</a>
 </p>
 
 <p align="center">
